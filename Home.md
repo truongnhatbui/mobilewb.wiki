@@ -1,1 +1,1 @@
-Welcome to the mobilewb wiki!
+ Let’s Work Together (LWT) LLC has a new product Mobile Laptop Interface Whiteboard (Mobile WB-3000) concept that was approved for development and launch.
