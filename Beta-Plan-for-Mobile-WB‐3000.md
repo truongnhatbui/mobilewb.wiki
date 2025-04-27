@@ -22,7 +22,7 @@ Type of Beta Test: Controlled Pilot (limited participants, pre-launch user feedb
 
 – Legal Team: Manages participant contracts and legal agreements.
 
-**Tester Recruitment	**
+**Tester Recruitment**
 
 • Recruit 25 external testers:
 
@@ -36,7 +36,7 @@ Type of Beta Test: Controlled Pilot (limited participants, pre-launch user feedb
 
 – Early adopter recognition and feature input acknowledgment.
 
-**Targets	**
+**Targets**
 
 • Testers will be contacted through:
 
@@ -56,7 +56,7 @@ Type of Beta Test: Controlled Pilot (limited participants, pre-launch user feedb
 
 • Objective 3: Gather at least 50 qualitative feedback comments on product features and usability within the 2-week beta window.
 
-**Test Management	**
+**Test Management**
 
 • Logistics:
 
@@ -70,7 +70,7 @@ Type of Beta Test: Controlled Pilot (limited participants, pre-launch user feedb
 
 – Company provides all test materials and transportation for testers if needed.
 
-**Communications Planning	**
+**Communications Planning**
 
 • 60 days pre-testing: Send initial tester invitation and RSVP form.
 
@@ -80,7 +80,7 @@ Type of Beta Test: Controlled Pilot (limited participants, pre-launch user feedb
 
 • Post-test: Thank you message, survey link, and certificate of participation.
 
-**Costs	**
+**Costs**
 
 • Budget:
 
@@ -96,7 +96,7 @@ Total: $35k
 
 • Funding Source: Product Sponsor (Operations Department).
 
-**Scheduling	**
+**Scheduling**
 
 • Testing Date: June 1–14, 20XX.
 
@@ -106,7 +106,7 @@ Total: $35k
 
 • Official Launch: July 1, 20XX.
 
-**Legal	**
+**Legal**
 
 • Legal Contracts:
 
